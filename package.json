@@ -1,0 +1,9 @@
+{
+  "name": "project-dev-kit",
+  "version": "2.1.0",
+  "description": "Rules, skills and agents for Claude Code that work in any project and any language",
+  "private": true,
+  "bin": { "project-dev-kit": "install.js" },
+  "files": ["kit", "install.js"],
+  "engines": { "node": ">=18.17" }
+}
